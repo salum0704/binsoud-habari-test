@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: salum0704/binsoud-habari
-          ref: optimize-firestore-index
+          ref: shared-firestore-cache-preview
           path: site
       - name: Configure Pages
         uses: actions/configure-pages@v5
