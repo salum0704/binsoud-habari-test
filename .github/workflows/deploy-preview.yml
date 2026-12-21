@@ -1,5 +1,6 @@
 name: Publish optimized preview
 # Preview branch is intentionally isolated from the production main branch.
+# Re-deploy after Timestamp cache compatibility update.
 
 on:
   workflow_dispatch:
