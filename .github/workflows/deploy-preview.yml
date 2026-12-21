@@ -1,4 +1,5 @@
 name: Publish optimized preview
+# Preview branch is intentionally isolated from the production main branch.
 
 on:
   workflow_dispatch:
